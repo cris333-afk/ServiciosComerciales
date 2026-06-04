@@ -38,11 +38,9 @@
             pServicio = new Panel();
             txtServicio = new TextBox();
             lblServicio = new Label();
-            pFecha = new Panel();
-            txtFecha = new TextBox();
             lblFecha = new Label();
             pEstado = new Panel();
-            txtEstado = new TextBox();
+            cboEstado = new ComboBox();
             pCosto = new Panel();
             txtCosto = new TextBox();
             lblEstado = new Label();
@@ -53,10 +51,10 @@
             btnGuardar = new Button();
             btnLimpiar = new Button();
             btnReportes = new Button();
+            dtpFecha = new DateTimePicker();
             pTelefono.SuspendLayout();
             pCliente.SuspendLayout();
             pServicio.SuspendLayout();
-            pFecha.SuspendLayout();
             pEstado.SuspendLayout();
             pCosto.SuspendLayout();
             pDescripcion.SuspendLayout();
@@ -66,9 +64,10 @@
             // 
             lblTitulo.AutoSize = true;
             lblTitulo.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTitulo.Location = new Point(12, 22);
+            lblTitulo.Location = new Point(15, 28);
+            lblTitulo.Margin = new Padding(4, 0, 4, 0);
             lblTitulo.Name = "lblTitulo";
-            lblTitulo.Size = new Size(442, 41);
+            lblTitulo.Size = new Size(522, 48);
             lblTitulo.TabIndex = 1;
             lblTitulo.Text = "Registrar Solicitud de Servicio";
             // 
@@ -76,44 +75,48 @@
             // 
             pTelefono.BackColor = Color.White;
             pTelefono.Controls.Add(txtTelefono);
-            pTelefono.Location = new Point(22, 192);
+            pTelefono.Location = new Point(28, 240);
+            pTelefono.Margin = new Padding(4);
             pTelefono.Name = "pTelefono";
-            pTelefono.Size = new Size(280, 35);
+            pTelefono.Size = new Size(350, 44);
             pTelefono.TabIndex = 10;
             // 
             // txtTelefono
             // 
             txtTelefono.BorderStyle = BorderStyle.None;
-            txtTelefono.Location = new Point(3, 12);
+            txtTelefono.Location = new Point(4, 15);
+            txtTelefono.Margin = new Padding(4);
             txtTelefono.Name = "txtTelefono";
-            txtTelefono.PasswordChar = '*';
-            txtTelefono.Size = new Size(277, 20);
+            txtTelefono.Size = new Size(342, 24);
             txtTelefono.TabIndex = 4;
             // 
             // pCliente
             // 
             pCliente.BackColor = Color.White;
             pCliente.Controls.Add(txtCliente);
-            pCliente.Location = new Point(28, 103);
+            pCliente.Location = new Point(35, 129);
+            pCliente.Margin = new Padding(4);
             pCliente.Name = "pCliente";
-            pCliente.Size = new Size(280, 35);
+            pCliente.Size = new Size(350, 44);
             pCliente.TabIndex = 9;
             // 
             // txtCliente
             // 
             txtCliente.BorderStyle = BorderStyle.None;
-            txtCliente.Location = new Point(0, 15);
+            txtCliente.Location = new Point(4, 9);
+            txtCliente.Margin = new Padding(4);
             txtCliente.Name = "txtCliente";
-            txtCliente.Size = new Size(271, 20);
+            txtCliente.Size = new Size(339, 24);
             txtCliente.TabIndex = 3;
             // 
             // lblTelefono
             // 
             lblTelefono.AutoSize = true;
             lblTelefono.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTelefono.Location = new Point(22, 160);
+            lblTelefono.Location = new Point(28, 200);
+            lblTelefono.Margin = new Padding(4, 0, 4, 0);
             lblTelefono.Name = "lblTelefono";
-            lblTelefono.Size = new Size(74, 20);
+            lblTelefono.Size = new Size(91, 25);
             lblTelefono.TabIndex = 8;
             lblTelefono.Text = "Telefono:";
             // 
@@ -121,9 +124,10 @@
             // 
             lblCliente.AutoSize = true;
             lblCliente.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblCliente.Location = new Point(22, 80);
+            lblCliente.Location = new Point(28, 100);
+            lblCliente.Margin = new Padding(4, 0, 4, 0);
             lblCliente.Name = "lblCliente";
-            lblCliente.Size = new Size(61, 20);
+            lblCliente.Size = new Size(76, 25);
             lblCliente.TabIndex = 7;
             lblCliente.Text = "Cliente:";
             // 
@@ -131,100 +135,91 @@
             // 
             pServicio.BackColor = Color.White;
             pServicio.Controls.Add(txtServicio);
-            pServicio.Location = new Point(25, 290);
+            pServicio.Location = new Point(31, 362);
+            pServicio.Margin = new Padding(4);
             pServicio.Name = "pServicio";
-            pServicio.Size = new Size(280, 35);
+            pServicio.Size = new Size(350, 44);
             pServicio.TabIndex = 12;
             // 
             // txtServicio
             // 
             txtServicio.BorderStyle = BorderStyle.None;
-            txtServicio.Location = new Point(3, 12);
+            txtServicio.Location = new Point(4, 15);
+            txtServicio.Margin = new Padding(4);
             txtServicio.Name = "txtServicio";
-            txtServicio.PasswordChar = '*';
-            txtServicio.Size = new Size(277, 20);
+            txtServicio.Size = new Size(343, 24);
             txtServicio.TabIndex = 4;
             // 
             // lblServicio
             // 
             lblServicio.AutoSize = true;
             lblServicio.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblServicio.Location = new Point(25, 258);
+            lblServicio.Location = new Point(31, 322);
+            lblServicio.Margin = new Padding(4, 0, 4, 0);
             lblServicio.Name = "lblServicio";
-            lblServicio.Size = new Size(124, 20);
+            lblServicio.Size = new Size(154, 25);
             lblServicio.TabIndex = 11;
             lblServicio.Text = "Tipo de Servicio:";
-            // 
-            // pFecha
-            // 
-            pFecha.BackColor = Color.White;
-            pFecha.Controls.Add(txtFecha);
-            pFecha.Location = new Point(484, 290);
-            pFecha.Name = "pFecha";
-            pFecha.Size = new Size(280, 35);
-            pFecha.TabIndex = 18;
-            // 
-            // txtFecha
-            // 
-            txtFecha.BorderStyle = BorderStyle.None;
-            txtFecha.Location = new Point(3, 12);
-            txtFecha.Name = "txtFecha";
-            txtFecha.PasswordChar = '*';
-            txtFecha.Size = new Size(277, 20);
-            txtFecha.TabIndex = 4;
             // 
             // lblFecha
             // 
             lblFecha.AutoSize = true;
             lblFecha.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblFecha.Location = new Point(484, 258);
+            lblFecha.Location = new Point(605, 322);
+            lblFecha.Margin = new Padding(4, 0, 4, 0);
             lblFecha.Name = "lblFecha";
-            lblFecha.Size = new Size(53, 20);
+            lblFecha.Size = new Size(66, 25);
             lblFecha.TabIndex = 17;
             lblFecha.Text = "Fecha:";
             // 
             // pEstado
             // 
             pEstado.BackColor = Color.White;
-            pEstado.Controls.Add(txtEstado);
-            pEstado.Location = new Point(484, 189);
+            pEstado.Controls.Add(cboEstado);
+            pEstado.Location = new Point(605, 236);
+            pEstado.Margin = new Padding(4);
             pEstado.Name = "pEstado";
-            pEstado.Size = new Size(280, 35);
+            pEstado.Size = new Size(350, 44);
             pEstado.TabIndex = 16;
             // 
-            // txtEstado
+            // cboEstado
             // 
-            txtEstado.BorderStyle = BorderStyle.None;
-            txtEstado.Location = new Point(3, 12);
-            txtEstado.Name = "txtEstado";
-            txtEstado.PasswordChar = '*';
-            txtEstado.Size = new Size(277, 20);
-            txtEstado.TabIndex = 4;
+            cboEstado.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboEstado.FlatStyle = FlatStyle.Flat;
+            cboEstado.FormattingEnabled = true;
+            cboEstado.Items.AddRange(new object[] { "Pendiente", "En proceso", "Finalizado" });
+            cboEstado.Location = new Point(4, 4);
+            cboEstado.Name = "cboEstado";
+            cboEstado.Size = new Size(343, 33);
+            cboEstado.TabIndex = 5;
             // 
             // pCosto
             // 
             pCosto.BackColor = Color.White;
             pCosto.Controls.Add(txtCosto);
-            pCosto.Location = new Point(484, 110);
+            pCosto.Location = new Point(605, 138);
+            pCosto.Margin = new Padding(4);
             pCosto.Name = "pCosto";
-            pCosto.Size = new Size(280, 35);
+            pCosto.Size = new Size(350, 44);
             pCosto.TabIndex = 15;
             // 
             // txtCosto
             // 
             txtCosto.BorderStyle = BorderStyle.None;
-            txtCosto.Location = new Point(3, 12);
+            txtCosto.Location = new Point(4, 15);
+            txtCosto.Margin = new Padding(4);
             txtCosto.Name = "txtCosto";
-            txtCosto.Size = new Size(271, 20);
+            txtCosto.Size = new Size(339, 24);
             txtCosto.TabIndex = 3;
             // 
             // lblEstado
             // 
             lblEstado.AutoSize = true;
             lblEstado.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblEstado.Location = new Point(484, 160);
+            lblEstado.Location = new Point(605, 200);
+            lblEstado.Margin = new Padding(4, 0, 4, 0);
             lblEstado.Name = "lblEstado";
-            lblEstado.Size = new Size(60, 20);
+            lblEstado.Size = new Size(74, 25);
             lblEstado.TabIndex = 14;
             lblEstado.Text = "Estado:";
             // 
@@ -232,9 +227,10 @@
             // 
             lblCosto.AutoSize = true;
             lblCosto.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblCosto.Location = new Point(484, 80);
+            lblCosto.Location = new Point(605, 100);
+            lblCosto.Margin = new Padding(4, 0, 4, 0);
             lblCosto.Name = "lblCosto";
-            lblCosto.Size = new Size(122, 20);
+            lblCosto.Size = new Size(148, 25);
             lblCosto.TabIndex = 13;
             lblCosto.Text = "Costo Estimado:";
             // 
@@ -242,28 +238,30 @@
             // 
             pDescripcion.BackColor = Color.White;
             pDescripcion.Controls.Add(txtDescripcion);
-            pDescripcion.Location = new Point(22, 370);
+            pDescripcion.Location = new Point(28, 462);
+            pDescripcion.Margin = new Padding(4);
             pDescripcion.Name = "pDescripcion";
-            pDescripcion.Size = new Size(730, 87);
+            pDescripcion.Size = new Size(912, 109);
             pDescripcion.TabIndex = 20;
             // 
             // txtDescripcion
             // 
             txtDescripcion.BorderStyle = BorderStyle.None;
-            txtDescripcion.Location = new Point(0, 6);
+            txtDescripcion.Location = new Point(0, 8);
+            txtDescripcion.Margin = new Padding(4);
             txtDescripcion.Multiline = true;
             txtDescripcion.Name = "txtDescripcion";
-            txtDescripcion.PasswordChar = '*';
-            txtDescripcion.Size = new Size(724, 81);
+            txtDescripcion.Size = new Size(905, 101);
             txtDescripcion.TabIndex = 4;
             // 
             // lblDescripcion
             // 
             lblDescripcion.AutoSize = true;
             lblDescripcion.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblDescripcion.Location = new Point(22, 347);
+            lblDescripcion.Location = new Point(28, 434);
+            lblDescripcion.Margin = new Padding(4, 0, 4, 0);
             lblDescripcion.Name = "lblDescripcion";
-            lblDescripcion.Size = new Size(137, 20);
+            lblDescripcion.Size = new Size(169, 25);
             lblDescripcion.TabIndex = 19;
             lblDescripcion.Text = "Descripcion breve:";
             // 
@@ -273,12 +271,14 @@
             btnGuardar.FlatStyle = FlatStyle.Flat;
             btnGuardar.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnGuardar.ForeColor = Color.White;
-            btnGuardar.Location = new Point(90, 512);
+            btnGuardar.Location = new Point(112, 640);
+            btnGuardar.Margin = new Padding(4);
             btnGuardar.Name = "btnGuardar";
-            btnGuardar.Size = new Size(128, 37);
+            btnGuardar.Size = new Size(160, 46);
             btnGuardar.TabIndex = 21;
             btnGuardar.Text = "Guardar";
             btnGuardar.UseVisualStyleBackColor = false;
+            btnGuardar.Click += btnGuardar_Click;
             // 
             // btnLimpiar
             // 
@@ -286,12 +286,14 @@
             btnLimpiar.FlatStyle = FlatStyle.Flat;
             btnLimpiar.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnLimpiar.ForeColor = Color.White;
-            btnLimpiar.Location = new Point(320, 512);
+            btnLimpiar.Location = new Point(400, 640);
+            btnLimpiar.Margin = new Padding(4);
             btnLimpiar.Name = "btnLimpiar";
-            btnLimpiar.Size = new Size(134, 37);
+            btnLimpiar.Size = new Size(168, 46);
             btnLimpiar.TabIndex = 22;
             btnLimpiar.Text = "Limpiar";
             btnLimpiar.UseVisualStyleBackColor = false;
+            btnLimpiar.Click += btnLimpiar_Click;
             // 
             // btnReportes
             // 
@@ -299,24 +301,34 @@
             btnReportes.FlatStyle = FlatStyle.Flat;
             btnReportes.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnReportes.ForeColor = Color.White;
-            btnReportes.Location = new Point(515, 512);
+            btnReportes.Location = new Point(644, 640);
+            btnReportes.Margin = new Padding(4);
             btnReportes.Name = "btnReportes";
-            btnReportes.Size = new Size(134, 37);
+            btnReportes.Size = new Size(168, 46);
             btnReportes.TabIndex = 23;
             btnReportes.Text = "Reportes";
             btnReportes.UseVisualStyleBackColor = false;
+            btnReportes.Click += btnReportes_Click;
+            // 
+            // dtpFecha
+            // 
+            dtpFecha.Format = DateTimePickerFormat.Short;
+            dtpFecha.Location = new Point(609, 370);
+            dtpFecha.Name = "dtpFecha";
+            dtpFecha.Size = new Size(343, 31);
+            dtpFecha.TabIndex = 5;
             // 
             // FrmRegistroServicio
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(872, 586);
+            ClientSize = new Size(1090, 732);
+            Controls.Add(dtpFecha);
             Controls.Add(btnReportes);
             Controls.Add(btnLimpiar);
             Controls.Add(btnGuardar);
             Controls.Add(pDescripcion);
             Controls.Add(lblDescripcion);
-            Controls.Add(pFecha);
             Controls.Add(lblFecha);
             Controls.Add(pEstado);
             Controls.Add(pCosto);
@@ -329,7 +341,7 @@
             Controls.Add(lblTelefono);
             Controls.Add(lblCliente);
             Controls.Add(lblTitulo);
-            Margin = new Padding(4, 4, 4, 4);
+            Margin = new Padding(4);
             Name = "FrmRegistroServicio";
             Text = "FrmRegistroServicio";
             Load += FrmRegistroServicio_Load;
@@ -339,10 +351,7 @@
             pCliente.PerformLayout();
             pServicio.ResumeLayout(false);
             pServicio.PerformLayout();
-            pFecha.ResumeLayout(false);
-            pFecha.PerformLayout();
             pEstado.ResumeLayout(false);
-            pEstado.PerformLayout();
             pCosto.ResumeLayout(false);
             pCosto.PerformLayout();
             pDescripcion.ResumeLayout(false);
@@ -363,11 +372,8 @@
         private Panel pServicio;
         private TextBox txtServicio;
         private Label lblServicio;
-        private Panel pFecha;
-        private TextBox txtFecha;
         private Label lblFecha;
         private Panel pEstado;
-        private TextBox txtEstado;
         private Panel pCosto;
         private TextBox txtCosto;
         private Label lblEstado;
@@ -378,5 +384,7 @@
         private Button btnGuardar;
         private Button btnLimpiar;
         private Button btnReportes;
+        private ComboBox cboEstado;
+        private DateTimePicker dtpFecha;
     }
 }
