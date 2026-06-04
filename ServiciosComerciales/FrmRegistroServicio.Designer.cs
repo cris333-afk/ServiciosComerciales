@@ -329,8 +329,10 @@
             Controls.Add(lblTelefono);
             Controls.Add(lblCliente);
             Controls.Add(lblTitulo);
+            Margin = new Padding(4, 4, 4, 4);
             Name = "FrmRegistroServicio";
             Text = "FrmRegistroServicio";
+            Load += FrmRegistroServicio_Load;
             pTelefono.ResumeLayout(false);
             pTelefono.PerformLayout();
             pCliente.ResumeLayout(false);
